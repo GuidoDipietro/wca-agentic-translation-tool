@@ -126,6 +126,22 @@
     },
     {
       "source": [
+        "advance"
+      ],
+      "preferred": [
+        "se qualifie",
+        "qualifier",
+        "se qualifient",
+        "qualifié",
+        "qualifiés",
+        "passer"
+      ],
+      "forbidden": [
+        "avancent"
+      ]
+    },
+    {
+      "source": [
         "advancement condition",
         "advancement conditions"
       ],
@@ -138,6 +154,20 @@
     },
     {
       "source": [
+        "approved"
+      ],
+      "preferred": [
+        "approuvé",
+        "approuvée",
+        "approuvés",
+        "approuvées",
+        "approuver"
+      ],
+      "forbidden": [],
+      "note": "Accorder en genre et en nombre."
+    },
+    {
+      "source": [
         "Approved Registrations"
       ],
       "preferred": [
@@ -145,6 +175,19 @@
       ],
       "forbidden": [],
       "note": "Locales"
+    },
+    {
+      "source": [
+        "approved timer",
+        "approved timers",
+        "Approved Timer List"
+      ],
+      "preferred": [
+        "chronomètre homologué",
+        "chronomètres homologués"
+      ],
+      "forbidden": [],
+      "note": "Regulations: 7f1a. Le matériel est « homologué », pas « approuvé »."
     },
     {
       "source": [
@@ -275,6 +318,22 @@
         "tchat"
       ],
       "note": "Usage fr-CA."
+    },
+    {
+      "source": [
+        "Clear"
+      ],
+      "preferred": [
+        "Effacer",
+        "Effacez",
+        "clair",
+        "claire",
+        "clairement",
+        "précise"
+      ],
+      "forbidden": [
+        "Retirer"
+      ]
     },
     {
       "source": [
@@ -722,6 +781,19 @@
     },
     {
       "source": [
+        "invalid"
+      ],
+      "preferred": [
+        "invalide",
+        "invalides"
+      ],
+      "forbidden": [
+        "non valide",
+        "non valides"
+      ]
+    },
+    {
+      "source": [
         "judge",
         "judges"
       ],
@@ -1104,6 +1176,22 @@
     },
     {
       "source": [
+        "Quit"
+      ],
+      "preferred": [
+        "Retirer",
+        "retrait",
+        "retiré",
+        "retirée",
+        "retirés",
+        "retirées"
+      ],
+      "forbidden": [
+        "Supprimer"
+      ]
+    },
+    {
+      "source": [
         "random state"
       ],
       "preferred": [
@@ -1254,6 +1342,20 @@
       ],
       "forbidden": [],
       "note": "Locales"
+    },
+    {
+      "source": [
+        "role",
+        "roles"
+      ],
+      "preferred": [
+        "rôle",
+        "rôles",
+        "poste",
+        "postes"
+      ],
+      "forbidden": [],
+      "note": "« poste » pour une fonction occupée dans une équipe, un comité ou un conseil."
     },
     {
       "source": [
@@ -1762,6 +1864,42 @@
       ],
       "forbidden": [],
       "note": "Locales"
+    },
+    {
+      "source": [
+        "WAPC",
+        "WAT",
+        "WCAT",
+        "WCT",
+        "WEAT",
+        "WFC",
+        "WIC",
+        "WMCT",
+        "WMT",
+        "WQAC",
+        "WRC",
+        "WRT",
+        "WSOT",
+        "WST"
+      ],
+      "preferred": [],
+      "forbidden": [
+        "la WAPC",
+        "la WAT",
+        "la WCAT",
+        "la WCT",
+        "la WEAT",
+        "la WFC",
+        "la WIC",
+        "la WMCT",
+        "la WMT",
+        "la WQAC",
+        "la WRC",
+        "la WRT",
+        "la WSOT",
+        "la WST"
+      ],
+      "note": "Sigles des équipes et comités de la WCA : toujours masculins (le WRT, du WST, au WMCT)."
     },
     {
       "source": [
