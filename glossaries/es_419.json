@@ -1095,6 +1095,19 @@
     },
     {
       "source": [
+        "Regulation"
+      ],
+      "preferred": [
+        "Regla"
+      ],
+      "forbidden": [
+        "Reglamento",
+        "Reglamentación"
+      ],
+      "note": "Cuando se refiere a una regla en específico del reglamento, por ejemplo \"Regulation 9v2\", se traduce como \"Regla 9v2\"."
+    },
+    {
+      "source": [
         "Rejected Registrations"
       ],
       "preferred": [
