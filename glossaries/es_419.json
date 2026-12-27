@@ -491,11 +491,11 @@
         "FTO"
       ],
       "preferred": [
-        "Face Turning Octahedron",
-        "FTO"
+        "FTO",
+        "Face Turning Octahedron (FTO)"
       ],
       "forbidden": [],
-      "note": "Nombre del evento conservado en inglés y su abreviatura. La forma corta FTO se usa como etiqueta en Locales y la forma desarrollada en Payload; no se infiere ninguna traducción nueva. Referencias: Locales: events->fto; Payload: announcements#6a759f13ee271725f767823b:summary."
+      "note": "En Locales, usar solo «FTO». En Payload CMS, usar «Face Turning Octahedron (FTO)». Referencias: Locales: events->fto; Payload: announcements#6a759f13ee271725f767823b:summary."
     },
     {
       "source": [
@@ -620,7 +620,7 @@
         "Lead Delegate"
       ],
       "preferred": [
-        "Delegado principal"
+        "Delegado Principal"
       ],
       "forbidden": [],
       "note": "Terminología documentada en el corpus local. Referencias: Locales: competitions->competition_form->labels->staff->lead_delegate_id; Payload: announcements#6a75a0d0ee271725f76789c5:content#37.0."
