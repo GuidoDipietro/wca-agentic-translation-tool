@@ -1,6 +1,6 @@
 # Bundled glossaries
 
-The reviewed [es-419 glossary](es_419.json) is the shared project default for Locales, Regulations and Payload, with 162 entries. New sessions load it automatically for es-419 or es_419 when no personal replacement exists.
+The reviewed [es-419 glossary](es_419.json) is the shared project default for Locales, Regulations and Payload, with 163 entries. New sessions load it automatically for es-419 or es_419 when no personal replacement exists.
 
 It preserves the confirmed terminology, including Trainee Delegate → Delegado en prácticas, competition → competición and puzzle cover → tapacubos. Completed Solves keeps Soluciones completadas in the profile; other nominal solve/solves labels use resolución/resoluciones. Stackmat is forbidden when translating timer references. Notes document the contexts and review decisions.
 
